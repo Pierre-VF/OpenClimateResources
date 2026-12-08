@@ -25,6 +25,7 @@ For those looking into climate-oriented job boards, check out the following link
 - [ClimateTechCareers](https://www.climatetechcareers.com/)
 - [ClimateTechList](https://www.climatetechlist.com/)
 - [EuroClimateJobs](https://www.euroclimatejobs.com/)
+- [Flyway](https://theflyway.work/): remote, part-time & contract climate, ESG & impact jobs and consultancies, with visa-friendly and career-change categories (totally free)
 - [GreenJobs](https://greenjobs.net/)
 - [Idealist](https://www.idealist.org/en)
 - [Impact Hustlers](https://impacthustlers.pallet.com/jobs)
